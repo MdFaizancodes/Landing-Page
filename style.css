@@ -72,3 +72,47 @@ button{
 }
 
 
+
+.cards-container{
+    display: flex;
+     gap: 35px;
+}
+
+.small-img-placeHolder{    
+
+  width: 155px;
+  height:155px;
+  border-radius: 10px;
+  border: 5px solid #5794f7;
+
+}
+
+.Information-heading-Container{
+
+    
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+
+}
+.information-img-text{
+
+    width: 155px;
+    text-align: center;
+    padding-top: 10px;
+   
+
+}
+.information-heading{
+
+font-size: 36px;
+Color: #1F2937;
+font-weight: 900;
+padding: 30px;
+
+}
+
+
+
+
